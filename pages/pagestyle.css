@@ -1,0 +1,40 @@
+:root {
+  --theme-color: #ff5757;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.wrapper {
+  width: 800px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+a {
+  color: #ff5757;
+}
+
+.link_cta {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.center {
+  text-align: center;
+}
+
+.footer {
+  /* White text on #ff5757 is about 3.1:1. White on #7a1a1a is about 10.5:1. */
+  background: #7a1a1a;
+  padding: 20px;
+  margin-top: 20px;
+  color: #fff;
+}
+
+.footer a {
+  color: #fff;
+}

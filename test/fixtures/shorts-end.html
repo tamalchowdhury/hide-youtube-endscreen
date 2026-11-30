@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!--
+  Shorts end-screen shape from player b485e332 endscreen.js (2026-11-30):
+  the end screen is div.html5-endscreen and gains ytp-shorts-branded-ui
+  when a Short has suggestions. Like and next controls are outside that overlay.
+  Live Shorts playback was not available in this environment (YouTube asked
+  the VM to sign in to confirm it is not a bot).
+-->
+<html>
+  <body>
+    <ytd-shorts>
+      <div id="shorts-player" class="html5-video-player ytp-shorts-mode">
+        <video class="html5-main-video"></video>
+        <div class="ytp-chrome-bottom">
+          <button class="ytp-play-button ytp-button" aria-label="Play">Play</button>
+        </div>
+        <div class="ytp-caption-window-container">
+          <span class="caption-window">Short caption</span>
+        </div>
+        <div class="html5-endscreen ytp-player-content ytp-shorts-branded-ui base-endscreen" style="display:block">
+          <div class="ytp-modern-endscreen-content">
+            <a class="ytp-suggestion-set ytp-modern-videowall-still" href="https://www.youtube.com/shorts/nextOne">Next short</a>
+          </div>
+        </div>
+        <div class="ytp-ce-element ytp-ce-video ytp-ce-element-show" style="display:block">Short end card</div>
+      </div>
+      <button id="like-button" aria-label="Like">Like</button>
+      <button id="navigation-button-down" aria-label="Next video">Next</button>
+    </ytd-shorts>
+  </body>
+</html>

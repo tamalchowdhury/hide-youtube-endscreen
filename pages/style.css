@@ -1,0 +1,12 @@
+body {
+  width: 240px;
+  font-family: sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: #ff5757;
+}
