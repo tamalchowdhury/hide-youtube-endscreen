@@ -9,7 +9,7 @@ This is a free portfolio project by [Tamal Chowdhury](https://tamalchowdhury.com
 
 ## Install from source
 
-Requires Node.js 22 to build, and Chrome 120+ or Firefox 128+.
+Requires Node.js 22. `npm run build` writes the zip files itself. Load the Chrome package in Chrome 120 or newer, and the Firefox package in Firefox 128 or newer. The Firefox package adds `background.scripts`, which Firefox runs in place of a service worker. Chrome 120 rejects a manifest that contains both, so that key is only in the Firefox package.
 
 ```bash
 npm install

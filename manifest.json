@@ -4,7 +4,6 @@
   "version": "3.1.0",
   "description": "Hides YouTube end cards and end-screen suggestions so the last moments of a video stay visible.",
   "background": {
-    "scripts": ["background.js"],
     "service_worker": "background.js"
   },
   "action": {

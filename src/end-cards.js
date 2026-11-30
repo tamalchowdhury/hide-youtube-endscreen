@@ -41,6 +41,11 @@
     ".ytp-upnext",
     ".ytp-autonav-endscreen-countdown-container",
     ".ytp-autonav-endscreen-countdown-overlay",
+    // The up-next card is the end-screen suggestion. With the player flag
+    // web_post_play_autonav_embiggening, a "Cancel autoplay" button is placed
+    // inside this card, and another Cancel sits beside it in .html5-endscreen.
+    // Both go away with the overlay. The control-bar switch .ytp-autonav-toggle
+    // is not listed here, so autoplay itself keeps working.
     ".ytp-autonav-endscreen-upnext-container",
   ];
 

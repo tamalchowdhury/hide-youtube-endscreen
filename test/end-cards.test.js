@@ -117,6 +117,25 @@ describe("hiding end screens", () => {
     expect(panel.textContent).toContain("Next in playlist");
   });
 
+  it("hides the up-next card and its cancel button, and leaves the autoplay switch", () => {
+    const card = document.createElement("div");
+    card.className = "ytp-autonav-endscreen-upnext-container";
+    const cancel = document.createElement("button");
+    cancel.className = "ytp-autonav-endscreen-upnext-header-close-button";
+    cancel.setAttribute("aria-label", "Cancel autoplay");
+    cancel.textContent = "Cancel autoplay";
+    card.appendChild(cancel);
+    document.querySelector("#movie_player").appendChild(card);
+
+    api.start(document, watchUrl);
+
+    expect(isHidden(card)).toBe(true);
+    expect(cancel.closest("[data-mindfully-hidden]")).toBe(card);
+    expect(document.querySelector(".ytp-autonav-toggle").hasAttribute("data-mindfully-hidden")).toBe(
+      false
+    );
+  });
+
   it("does not hide playback controls, captions, autoplay, or info-card teasers", () => {
     api.start(document, watchUrl);
     for (const selector of [
@@ -257,7 +276,7 @@ describe("extension package", () => {
     expect(manifest.content_scripts[0].exclude_matches).toContain("*://studio.youtube.com/*");
     expect(manifest.content_scripts[0].js).toEqual(["src/end-cards.js", "content.js"]);
     expect(manifest.background.service_worker).toBe("background.js");
-    expect(manifest.background.scripts).toEqual(["background.js"]);
+    expect(manifest.background.scripts).toBeUndefined();
 
     const content = readFileSync(join(root, "content.js"), "utf8");
     const background = readFileSync(join(root, "background.js"), "utf8");

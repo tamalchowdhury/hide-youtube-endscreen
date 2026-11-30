@@ -13,6 +13,10 @@ describe("store packages", () => {
 
     expect(chrome.version).toBe("3.1.0");
     expect(chrome.browser_specific_settings).toBeUndefined();
+    expect(chrome.background.scripts).toBeUndefined();
+    expect(chrome.background.service_worker).toBe("background.js");
+    expect(firefox.background.scripts).toEqual(["background.js"]);
+    expect(firefox.background.service_worker).toBe("background.js");
     expect(firefox.version).toBe("3.1.0");
     expect(firefox.browser_specific_settings.gecko.id).toBe(FIREFOX_EXTENSION_ID);
     expect(firefox.browser_specific_settings.gecko.strict_min_version).toBe("128.0");
