@@ -1,36 +1,35 @@
 {
   "manifest_version": 3,
   "name": "Mindfully. Hide YouTube End Cards",
-  "version": "3.0.1",
-  "description": "Mindfully Hides YouTube end cards so you don't miss the climax part of the music video or movie clip",
-  "permissions": [
-    "declarativeContent"
-  ],
+  "version": "3.1.0",
+  "description": "Hides YouTube end cards and end-screen suggestions so the last moments of a video stay visible.",
   "background": {
-    "service_worker": "background.js",
-    "type": "module"
+    "scripts": ["background.js"],
+    "service_worker": "background.js"
   },
   "action": {
     "default_popup": "pages/popup.html",
-    "default_title": "Mindfully. Hides YouTube Distractions"
+    "default_title": "Mindfully. Hide YouTube End Cards",
+    "default_icon": {
+      "16": "images/icon16.png",
+      "32": "images/icon32.png",
+      "48": "images/icon48.png",
+      "128": "images/icon128.png"
+    }
   },
-  "options_page": "pages/installed.html",
   "content_scripts": [
     {
-      "matches": [
-        "*://*.youtube.com/*"
-      ],
+      "matches": ["*://*.youtube.com/*", "*://youtube.com/*"],
+      "exclude_matches": ["*://studio.youtube.com/*"],
       "run_at": "document_idle",
-      "js": [
-        "content.js"
-      ],
+      "js": ["src/end-cards.js", "content.js"],
       "all_frames": false
     }
   ],
   "icons": {
-    "16": "images/icon128.png",
-    "32": "images/icon128.png",
-    "48": "images/icon128.png",
+    "16": "images/icon16.png",
+    "32": "images/icon32.png",
+    "48": "images/icon48.png",
     "128": "images/icon128.png"
   }
 }

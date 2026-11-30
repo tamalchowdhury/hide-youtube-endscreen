@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!--
+  Watch-page player near the end of a video.
+  Suggestion tile, control classes, and aria-labels were captured from
+  youtube.com/watch?v=hTx5fJWumWY on 2026-11-30 (player b485e332).
+  The creator end card markup follows annotations_module.js in that same
+  player: playback was blocked by YouTube's bot check before a live end
+  card was inserted, so this card was not screenshotted in place.
+  SVG icon paths are omitted.
+-->
+<html>
+  <body>
+    <div id="watch-page">
+      <div id="movie_player" class="html5-video-player ytp-delhi-modern ended-mode" aria-label="YouTube Video Player">
+        <video class="html5-main-video"></video>
+        <div class="ytp-chrome-bottom">
+          <div class="ytp-progress-bar-container">
+            <div class="ytp-progress-bar" aria-label="Seek"></div>
+          </div>
+          <div class="ytp-chrome-controls">
+            <button class="ytp-play-button ytp-button" aria-label="Play (k)">Play</button>
+            <button class="ytp-subtitles-button ytp-button" aria-label="Subtitles/closed captions unavailable">CC</button>
+            <button class="ytp-button ytp-settings-button" aria-label="Settings">Settings</button>
+            <button class="ytp-fullscreen-button ytp-button" aria-label="Full screen (f)">Full screen</button>
+            <button class="ytp-button ytp-autonav-toggle delhi-fast-follow-autonav-toggle" aria-label="Autoplay is on">Autoplay</button>
+          </div>
+        </div>
+        <div class="ytp-caption-window-container">
+          <span class="caption-window ytp-caption-window-bottom">The last line of the scene.</span>
+        </div>
+        <div class="ytp-cards-teaser" style="display:block">Info card teaser</div>
+        <div class="ytp-ce-element ytp-ce-video ytp-ce-element-show" tabindex="0" aria-label="Batfleck and Wonder Woman" style="display:block">
+          <div class="ytp-ce-element-shadow"></div>
+          <div class="ytp-ce-covering-image"></div>
+          <a class="ytp-ce-covering-overlay" href="https://www.youtube.com/watch?v=sNlDCrrBA5c">
+            <div class="ytp-ce-video-title">Batfleck &amp; Wonder Woman</div>
+            <div class="ytp-ce-video-duration">3:19</div>
+          </a>
+        </div>
+        <div class="ytp-ce-element ytp-ce-playlist ytp-ce-element-show" aria-label="Playlist" style="display:block">
+          <div class="ytp-ce-playlist-title">More from this creator</div>
+        </div>
+        <div class="ytp-ce-hide-button-container ytp-ce-element-show">
+          <button type="button" aria-label="Hide">Hide</button>
+        </div>
+        <div class="html5-endscreen ytp-player-content modern-videowall-endscreen" style="display:block">
+          <div class="ytp-modern-endscreen-content">
+            <a class="ytp-modern-videowall-still ytp-suggestion-set" target="" aria-label="Batfleck &amp; Wonder Woman | THE FLASH [4k, HDR] 3 minutes, 19 seconds" href="https://www.youtube.com/watch?v=sNlDCrrBA5c" data-is-live="false" data-is-list="false" data-is-mix="false"><div class="ytp-modern-videowall-still-image" style="background-image: url(&quot;https://i1.ytimg.com/vi/sNlDCrrBA5c/hqdefault.jpg&quot;);"><span class="ytp-modern-videowall-still-info-duration">3:19</span></div><span class="ytp-modern-videowall-still-info" aria-hidden="true"><span class="ytp-modern-videowall-still-info-bg"><span class="ytp-modern-videowall-still-info-content" style="will-change: opacity;"><span class="ytp-modern-videowall-still-info-title">Batfleck &amp; Wonder Woman | THE FLASH [4k, HDR]</span><span class="ytp-modern-videowall-still-info-author">Flashback FM</span><span class="ytp-modern-videowall-still-view-count-and-date-info">4.3M • 2y ago</span><span class="ytp-modern-videowall-still-info-live">Live</span></span></span></span><span class="ytp-modern-videowall-still-listlabel-regular ytp-modern-videowall-still-listlabel" aria-hidden="true"><span class="ytp-modern-videowall-still-listlabel-icon"></span>Playlist<span class="ytp-modern-videowall-still-listlabel-length"> (<span></span>)</span></span><span class="ytp-modern-videowall-still-listlabel-mix ytp-modern-videowall-still-listlabel" aria-hidden="true"><span class="ytp-modern-videowall-still-listlabel-mix-icon"></span>Mix<span class="ytp-modern-videowall-still-listlabel-length"> (50+)</span></span></a>
+          </div>
+          <div class="ytp-upnext ytp-player-content" aria-label="Up next">Up next</div>
+        </div>
+        <div class="ytp-fullscreen-grid" style="display:block">
+          <button class="ytp-fullscreen-grid-expand-button ytp-button" aria-label="Hide recommendations grid">Hide videos</button>
+          <div class="ytp-fullscreen-grid-stills-container">
+            <a class="ytp-modern-videowall-still ytp-suggestion-set" href="https://www.youtube.com/watch?v=abc" aria-label="Suggested video">Suggested video</a>
+          </div>
+        </div>
+        <div class="ytp-autonav-endscreen-countdown-overlay" style="display:block">Playing next in 5</div>
+      </div>
+      <ytd-playlist-panel-renderer id="playlist">
+        <a href="https://www.youtube.com/watch?v=sNlDCrrBA5c&amp;list=PL123">Next in playlist</a>
+      </ytd-playlist-panel-renderer>
+    </div>
+  </body>
+</html>

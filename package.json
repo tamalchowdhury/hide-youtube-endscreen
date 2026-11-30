@@ -1,0 +1,16 @@
+{
+  "name": "mindfully-hide-youtube-end-cards",
+  "version": "3.1.0",
+  "private": true,
+  "description": "Hides YouTube end cards and end-screen suggestions.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "build": "node scripts/build.js"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "vitest": "^3.2.4"
+  }
+}
