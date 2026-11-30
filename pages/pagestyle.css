@@ -1,0 +1,39 @@
+:root {
+  --theme-color: #ff5757;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.wrapper {
+  width: 800px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+a {
+  color: #ff5757;
+}
+
+.link_cta {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.center {
+  text-align: center;
+}
+
+.footer {
+  background: var(--theme-color);
+  padding: 20px;
+  margin-top: 20px;
+  color: #fff;
+}
+
+.footer a {
+  color: #fff;
+}
